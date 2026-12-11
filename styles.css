@@ -12,3 +12,6 @@
 
 /* Single always-visible resume action */
 body > a.floating-resume{position:fixed!important;z-index:2147483647!important;display:inline-flex!important;visibility:visible!important;opacity:1!important;right:24px;bottom:24px;right:max(24px,env(safe-area-inset-right));bottom:max(24px,env(safe-area-inset-bottom));background:#78e8d7!important;color:#07131d!important;border:1px solid #b4fff2;text-decoration:none;align-items:center;justify-content:center;white-space:nowrap;min-height:48px;box-shadow:0 6px 24px #0009;pointer-events:auto}body > a.floating-resume:focus-visible{outline:3px solid white;outline-offset:4px}body{padding-bottom:76px}@media(max-width:760px){body > a.floating-resume{right:12px;bottom:12px;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom))}}
+
+/* Compact section rhythm: 10px on either side = 20px between sections. */
+main > section{margin-block:0!important;padding-block:10px!important}main > section.section{padding-block:10px!important}main > section.hero{padding-top:10px!important}main > section:last-child{padding-bottom:20px!important}
