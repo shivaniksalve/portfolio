@@ -15,3 +15,6 @@ body > a.floating-resume{position:fixed!important;z-index:2147483647!important;d
 
 /* Compact section rhythm: 10px on either side = 20px between sections. */
 main > section{margin-block:0!important;padding-block:10px!important}main > section.section{padding-block:10px!important}main > section.hero{padding-top:10px!important}main > section:last-child{padding-bottom:20px!important}
+
+/* Compact footer without redundant reserved space. */
+body{padding-bottom:0!important}.footer{padding:0!important;margin:0!important}.footer-inner{min-height:0!important;padding:12px 0!important;gap:10px!important}.footer-inner>span{margin:0!important}main > section:last-child{padding-bottom:10px!important}@media(max-width:760px){.footer-inner{padding:10px 0!important;gap:8px!important}.footer-inner>span{width:100%;font-size:11px}.footer{padding-bottom:58px!important}}
