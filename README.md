@@ -16,7 +16,7 @@ My focus is requirements-based validation, systematic defect investigation, regr
 
 | Organization | Domain | Contribution |
 | --- | --- | --- |
-| HARMAN International (Mar 2025 – Jul 2026) | Tata iRA infotainment and connected vehicles | Executed 600+ manual and functional test cases; validated builds and tracked critical defects. |
+| HARMAN International (Mar 2025 – Jul 2026) | Tata iRA infotainment and connected vehicles | Executed 2,000+ manual and functional test cases; validated builds and tracked critical defects. |
 | SEDEMAC Mechatronics (Jul 2024 – Mar 2025) | PCBA and ECU quality | Validated 2,000+ units and investigated component defects before dispatch. |
 | Dana TM4 India (Dec 2022 – Jul 2024) | Electric motor testing | Performed functional validation, troubleshooting and test result documentation. |
 
