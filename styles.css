@@ -25,3 +25,9 @@ body{padding-bottom:0}
 #resume-fab:focus-visible{outline:3px solid white;outline-offset:3px}
 @media(max-width:760px){:root{--gutter:20px}.hero.section{gap:24px}.hero-art{width:min(100%,470px)}.footer-inner{padding:12px 0;gap:8px}.footer-inner>span{width:100%}.footer{padding-bottom:64px}#resume-fab{inset:auto max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) auto;padding:10px 14px}}
 @media(max-width:360px){:root{--gutter:16px}}
+
+/* Reduce shared horizontal gutters by 10%; refine hero spacing. */
+:root{--gutter:clamp(18px,2.7vw,43.2px)}
+.container{max-width:calc(1600px + (100vw - 1600px)*0.1)}
+main{padding-top:20px}.hero .eyebrow{margin:0}.hero .identity{margin:20px 0 20px}.hero .identity .hello{margin:0}
+@media(max-width:760px){:root{--gutter:18px}}@media(max-width:360px){:root{--gutter:14.4px}}
