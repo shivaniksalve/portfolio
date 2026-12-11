@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 6296 >>
+stream
+BT /F2 19 Tf 0.08 0.10 0.15 rg 38 804 Td (SHIVANI KAUTIK SALVE) Tj ET
+BT /F2 12 Tf 0.08 0.10 0.15 rg 38 781.3 Td (Software QA Engineer | Manual & Functional Testing) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 765.5999999999999 Td (Pune, Maharashtra, India | +91 8263074852 | shivanisalve2004@gmail.com) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 752.3999999999999 Td (Portfolio: https://shivaniksalve.github.io/portfolio/) Tj ET
+BT /F2 11 Tf 0.08 0.25 0.36 rg 38 732.1999999999998 Td (PROFESSIONAL SUMMARY) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 717.4999999999998 Td (QA and testing professional with 3+ years of combined experience in automotive software testing, embedded) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 705.7999999999997 Td (systems validation and technical quality assurance, including 1+ year of direct software QA experience at) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 694.0999999999997 Td (HARMAN. Skilled in manual and functional testing, test case design and execution, regression testing, defect) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 682.3999999999996 Td (lifecycle management and system validation. Additional knowledge of SQL, API testing, Postman and web) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 670.6999999999996 Td (application testing, with a focus on software QA roles across industries.) Tj ET
+BT /F2 11 Tf 0.08 0.25 0.36 rg 38 650.4999999999995 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 635.7999999999995 Td (Software testing: Manual, functional, regression, smoke, sanity, integration, system, exploratory and user) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 624.0999999999995 Td (acceptance testing \(UAT\).) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 610.8999999999994 Td (QA processes: Test planning, test scenarios, test cases, defect reporting, retesting, build validation,) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 599.1999999999994 Td (troubleshooting and log analysis.) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 585.9999999999993 Td (Tools and domains: Internal testing software, diagnostic tools, log analysis tools, infotainment, connected) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 574.2999999999993 Td (vehicles, ECU, PCBA and electric motor testing.) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 561.0999999999992 Td (Additional knowledge: SQL, API testing, Postman, database testing, web application testing, basic Python,) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 549.3999999999992 Td (SDLC, STLC and Agile/Scrum.) Tj ET
+BT /F2 11 Tf 0.08 0.25 0.36 rg 38 529.1999999999991 Td (PROFESSIONAL EXPERIENCE) Tj ET
+BT /F2 10 Tf 0.08 0.10 0.15 rg 38 510.4999999999991 Td (QA Engineer | HARMAN International, Pune) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 496.7999999999991 Td (Mar 2025 - Jul 2026 | Tata iRA - Automotive Infotainment & Connected Vehicle System) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 483.5999999999991 Td (- Prepared test plans, scenarios and test cases; executed 600+ manual and functional test cases against) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 471.8999999999991 Td (software requirements.) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 458.69999999999914 Td (- Performed regression, smoke, sanity, integration, system, exploratory and user acceptance testing; validated) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 446.99999999999915 Td (software builds and retested fixes.) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 433.79999999999916 Td (- Validated Bluetooth, Wi-Fi, Android Auto, Apple CarPlay, navigation/GPS, touchscreen UI, audio, multimedia) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 422.09999999999917 Td (and phone connectivity.) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 408.8999999999992 Td (- Tested connected vehicle features, OTA updates, vehicle settings and the Tata iRA mobile application.) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 395.6999999999992 Td (- Identified, reproduced and tracked critical software defects before release; used diagnostic and log) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 383.9999999999992 Td (analysis tools and collaborated with developers to improve system stability and reliability.) Tj ET
+BT /F2 10 Tf 0.08 0.10 0.15 rg 38 366.7999999999992 Td (Junior Trainee - Quality | SEDEMAC Mechatronics Pvt. Ltd., Pune) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 353.0999999999992 Td (Jul 2024 - Mar 2025 | PCBA & ECU Testing) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 339.89999999999924 Td (- Performed functional testing and quality validation of 2,000+ printed circuit board assemblies \(PCBA\) and) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 328.19999999999925 Td (electronic control units \(ECU\) using testing software and technical tools.) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 314.99999999999926 Td (- Verified hardware and software functionality, investigated component defects before dispatch and documented) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 303.2999999999993 Td (test results, contributing to reduced product rejection rates.) Tj ET
+BT /F2 10 Tf 0.08 0.10 0.15 rg 38 286.0999999999993 Td (Junior Engineer Trainee | Dana TM4 India Pvt. Ltd., Pune) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 272.3999999999993 Td (Dec 2022 - Jul 2024 | Electric Motor Testing & System Validation) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 259.1999999999993 Td (- Executed functional and technical tests on electric motors using multiple testing tools and software to) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 247.49999999999932 Td (validate product functionality and performance.) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 234.29999999999933 Td (- Identified recurring technical issues, supported corrective actions and improved testing efficiency through) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 222.59999999999934 Td (troubleshooting, test result monitoring and documentation.) Tj ET
+BT /F2 11 Tf 0.08 0.25 0.36 rg 38 202.39999999999935 Td (EDUCATION) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 187.69999999999936 Td (B.E. - Electronics & Telecommunication | Aurangabad College of Engineering | Final year, pursuing) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 174.49999999999937 Td (Diploma - Electronics & Telecommunication | Government Polytechnic Autonomous Institute, Aurangabad | 80%) Tj ET
+BT /F1 9.5 Tf 0.08 0.10 0.15 rg 38 161.2999999999994 Td (Languages: Marathi, Hindi, English) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6743
+%%EOF
